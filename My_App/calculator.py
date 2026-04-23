@@ -1,3 +1,4 @@
+# Class Calculator
 class Calculator:
     @staticmethod
     def add(a: float, b: float) -> float:
